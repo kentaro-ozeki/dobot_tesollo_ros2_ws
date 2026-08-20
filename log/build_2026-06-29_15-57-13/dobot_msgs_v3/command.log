@@ -1,0 +1,4 @@
+Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3 -- -j12 -l12
+Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3 -- -j12 -l12
+Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3
+Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3

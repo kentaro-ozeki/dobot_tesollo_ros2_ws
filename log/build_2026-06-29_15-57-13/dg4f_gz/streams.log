@@ -1,0 +1,35 @@
+[0.406s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz -- -j12 -l12
+[1.592s] [ 50%] [32mBuilding CXX object CMakeFiles/dg4f_gz_test_cpp.dir/src/dg4f_gz_test.cpp.o[0m
+[11.283s] [100%] [32m[1mLinking CXX executable dg4f_gz_test_cpp[0m
+[11.881s] [100%] Built target dg4f_gz_test_cpp
+[11.912s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz -- -j12 -l12
+[11.915s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz
+[11.930s] -- Install configuration: ""
+[11.933s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test_cpp
+[11.937s] -- Set runtime path of "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test_cpp" to ""
+[11.937s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config
+[11.939s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/world.sdf
+[11.940s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/dg4f_gz_controller_.yaml
+[11.940s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/dg4f_gz_controller.yaml
+[11.940s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/gui.config
+[11.941s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/urdf
+[11.942s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/urdf/dg4f_gz.xacro
+[11.942s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/launch
+[11.943s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/launch/dg4f_gz.launch.py
+[11.943s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test.py
+[11.945s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/package_run_dependencies/dg4f_gz
+[11.946s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/parent_prefix_path/dg4f_gz
+[11.947s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/ament_prefix_path.sh
+[11.948s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/ament_prefix_path.dsv
+[11.948s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/path.sh
+[11.948s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/path.dsv
+[11.949s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.bash
+[11.949s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.sh
+[11.950s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.zsh
+[11.950s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.dsv
+[11.950s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/package.dsv
+[11.953s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/packages/dg4f_gz
+[11.953s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/cmake/dg4f_gzConfig.cmake
+[11.954s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/cmake/dg4f_gzConfig-version.cmake
+[11.954s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/package.xml
+[11.959s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz

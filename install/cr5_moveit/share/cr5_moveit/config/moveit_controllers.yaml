@@ -1,0 +1,65 @@
+# MoveIt uses this configuration for controller management
+
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - cr5_group_controller
+    - dg4f_controller
+    - dg3f_m_controller
+
+  cr5_group_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+      - joint1
+      - joint2
+      - joint3
+      - joint4
+      - joint5
+      - joint6
+
+  dg4f_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: false
+    joints:
+      - j_dg_1_inner
+      - j_dg_1_outer
+      - j_dg_1_1
+      - j_dg_1_2
+      - j_dg_1_3
+      - j_dg_1_4
+      - j_dg_2_1
+      - j_dg_2_2
+      - j_dg_2_3
+      - j_dg_2_4
+      - j_dg_3_1
+      - j_dg_3_2
+      - j_dg_3_3
+      - j_dg_3_4
+      - j_dg_4_inner
+      - j_dg_4_outer
+      - j_dg_4_1
+      - j_dg_4_2
+      - j_dg_4_3
+      - j_dg_4_4
+
+  dg3f_m_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: false
+    joints:
+      - j_dg_1_1
+      - j_dg_1_2
+      - j_dg_1_3
+      - j_dg_1_4
+      - j_dg_2_1
+      - j_dg_2_2
+      - j_dg_2_3
+      - j_dg_2_4
+      - j_dg_3_1
+      - j_dg_3_2
+      - j_dg_3_3
+      - j_dg_3_4

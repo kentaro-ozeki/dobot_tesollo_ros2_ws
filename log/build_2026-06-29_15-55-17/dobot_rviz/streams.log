@@ -1,0 +1,122 @@
+[0.107s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_rviz -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz
+[1.589s] -- The C compiler identification is GNU 11.4.0
+[1.589s] -- The CXX compiler identification is GNU 11.4.0
+[1.590s] -- Detecting C compiler ABI info
+[1.875s] -- Detecting C compiler ABI info - done
+[1.893s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.893s] -- Detecting C compile features
+[1.894s] -- Detecting C compile features - done
+[1.901s] -- Detecting CXX compiler ABI info
+[2.212s] -- Detecting CXX compiler ABI info - done
+[2.227s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.228s] -- Detecting CXX compile features
+[2.228s] -- Detecting CXX compile features - done
+[2.237s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.586s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.818s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.026s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.031s] -- Added test 'lint_cmake' to check CMake code style
+[3.036s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.054s] -- Added test 'xmllint' to check XML markup files
+[3.060s] -- Configuring done
+[3.079s] -- Generating done
+[3.085s] -- Build files have been written to: /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz
+[3.097s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_rviz -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz
+[3.101s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz -- -j12 -l12
+[3.212s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz -- -j12 -l12
+[3.240s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz
+[3.260s] -- Install configuration: ""
+[3.260s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/launch
+[3.265s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/launch/dobot_rviz.launch.py
+[3.266s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf
+[3.267s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova2_robot.urdf
+[3.267s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr7_robot.urdf
+[3.268s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr5_robot.urdf
+[3.268s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr12_robot.urdf
+[3.269s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr10_robot.urdf
+[3.269s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr16_robot.urdf
+[3.269s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr3_robot.urdf
+[3.269s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova5_robot.urdf
+[3.270s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/rviz
+[3.272s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/rviz/urdf.rviz
+[3.272s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes
+[3.273s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16
+[3.274s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/base_link.STL
+[3.279s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link3.STL
+[3.282s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link5.STL
+[3.283s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link6.STL
+[3.285s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link2.STL
+[3.287s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link1.STL
+[3.288s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link4.STL
+[3.289s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12
+[3.291s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J4.STL
+[3.294s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/base_link0.STL
+[3.298s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J5.STL
+[3.301s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J1.STL
+[3.302s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J6.STL
+[3.303s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J3.STL
+[3.305s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J2.STL
+[3.307s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5
+[3.309s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/base_link.STL
+[3.312s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link3.STL
+[3.314s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link5.STL
+[3.320s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link6.STL
+[3.325s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link2.STL
+[3.327s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link1.STL
+[3.330s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link4.STL
+[3.333s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10
+[3.339s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/base_link.STL
+[3.341s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link3.STL
+[3.342s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link5.STL
+[3.344s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link6.STL
+[3.345s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link2.STL
+[3.347s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link1.STL
+[3.348s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link4.STL
+[3.349s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7
+[3.350s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J4.STL
+[3.353s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/base_link0.STL
+[3.354s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J5.STL
+[3.357s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J1.STL
+[3.359s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J6.STL
+[3.361s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J3.STL
+[3.364s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J2.STL
+[3.368s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3
+[3.369s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/base_link.STL
+[3.376s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link3.STL
+[3.379s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link5.STL
+[3.381s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link6.STL
+[3.383s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link2.STL
+[3.385s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link1.STL
+[3.387s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/Link4.STL
+[3.388s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2
+[3.389s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/base_link.STL
+[3.391s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link3.STL
+[3.393s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link5.STL
+[3.396s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link6.STL
+[3.397s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link2.STL
+[3.400s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link1.STL
+[3.402s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link4.STL
+[3.405s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5
+[3.406s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link3.dae
+[3.410s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link5.dae
+[3.412s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/base_link.dae
+[3.413s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link6.dae
+[3.416s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link4.dae
+[3.417s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link1.dae
+[3.419s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/Link2.dae
+[3.429s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/ament_index/resource_index/package_run_dependencies/dobot_rviz
+[3.430s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/ament_index/resource_index/parent_prefix_path/dobot_rviz
+[3.433s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.sh
+[3.440s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.dsv
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/environment/path.sh
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/environment/path.dsv
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/local_setup.bash
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/local_setup.sh
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/local_setup.zsh
+[3.441s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/local_setup.dsv
+[3.442s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.dsv
+[3.442s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/ament_index/resource_index/packages/dobot_rviz
+[3.445s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig.cmake
+[3.445s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig-version.cmake
+[3.445s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.xml
+[3.454s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz

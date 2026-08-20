@@ -1,0 +1,25 @@
+running egg_info
+writing ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/PKG-INFO
+writing dependency_links to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/dependency_links.txt
+writing entry points to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/entry_points.txt
+writing requirements to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/requires.txt
+writing top-level names to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/top_level.txt
+reading manifest file '../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/SOURCES.txt'
+writing manifest file '../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/SOURCES.txt'
+running build
+running build_py
+copying cr5_dg4f_cell/robot_description_topic.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell
+running install
+running install_lib
+copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell/robot_description_topic.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell
+byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell/robot_description_topic.py to robot_description_topic.cpython-310.pyc
+running install_data
+copying package.xml -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell
+copying launch/cr5_dg4f_gazebo.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/launch
+running install_egg_info
+removing '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell-0.0.1-py3.10.egg-info' (and everything under it)
+Copying ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell-0.0.1-py3.10.egg-info
+running install_scripts
+Installing continuous_cell script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/cr5_dg4f_cell
+Installing robot_description_topic script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/cr5_dg4f_cell
+writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/install.log'

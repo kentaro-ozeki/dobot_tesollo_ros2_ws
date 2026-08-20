@@ -1,0 +1,22 @@
+[3.935s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_moveit': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_moveit build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/install.log --single-version-externally-managed install_data
+[4.695s] running egg_info
+[4.696s] writing ../../../build/dobot_moveit/dobot_moveit.egg-info/PKG-INFO
+[4.697s] writing dependency_links to ../../../build/dobot_moveit/dobot_moveit.egg-info/dependency_links.txt
+[4.697s] writing entry points to ../../../build/dobot_moveit/dobot_moveit.egg-info/entry_points.txt
+[4.698s] writing requirements to ../../../build/dobot_moveit/dobot_moveit.egg-info/requires.txt
+[4.698s] writing top-level names to ../../../build/dobot_moveit/dobot_moveit.egg-info/top_level.txt
+[4.703s] reading manifest file '../../../build/dobot_moveit/dobot_moveit.egg-info/SOURCES.txt'
+[4.707s] writing manifest file '../../../build/dobot_moveit/dobot_moveit.egg-info/SOURCES.txt'
+[4.708s] running build
+[4.709s] running build_py
+[4.710s] running install
+[4.711s] running install_lib
+[4.713s] running install_data
+[4.714s] running install_egg_info
+[4.719s] removing '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit-0.0.0-py3.10.egg-info' (and everything under it)
+[4.721s] Copying ../../../build/dobot_moveit/dobot_moveit.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit-0.0.0-py3.10.egg-info
+[4.726s] running install_scripts
+[4.778s] Installing action_move_server script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/dobot_moveit
+[4.779s] Installing joint_states script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/dobot_moveit
+[4.779s] writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/install.log'
+[4.856s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_moveit' returned '0': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_moveit build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_moveit/install.log --single-version-externally-managed install_data

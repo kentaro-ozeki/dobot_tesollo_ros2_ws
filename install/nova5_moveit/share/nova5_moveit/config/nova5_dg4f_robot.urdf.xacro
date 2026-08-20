@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="nova5_robot">
+  <xacro:arg name="initial_positions_file" default="initial_positions.yaml"/>
+  <xacro:arg name="mount_xyz" default="0 0.088328 0"/>
+  <xacro:arg name="mount_rpy" default="-1.5708 0 0"/>
+
+  <!-- Nova5 model for MoveIt -->
+  <xacro:include filename="$(find dobot_rviz)/urdf/nova5_robot.urdf"/>
+
+  <!-- DG4F model -->
+  <xacro:include filename="$(find dg4f_description)/urdf/dg4f.urdf"/>
+
+  <joint name="nova5_link5_to_dg4f_mount" type="fixed">
+    <parent link="Link5"/>
+    <child link="l_dg_mount"/>
+    <origin xyz="$(arg mount_xyz)" rpy="$(arg mount_rpy)"/>
+  </joint>
+
+  <!-- Keep existing fake ros2_control for MoveIt -->
+  <xacro:include filename="nova5_robot.ros2_control.xacro"/>
+  <xacro:nova5_robot_ros2_control
+    name="FakeSystem"
+    initial_positions_file="$(arg initial_positions_file)"/>
+</robot>

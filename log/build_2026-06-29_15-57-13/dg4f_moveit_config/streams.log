@@ -1,0 +1,51 @@
+[1.835s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_moveit_config -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config
+[2.761s] -- The C compiler identification is GNU 11.4.0
+[5.882s] -- The CXX compiler identification is GNU 11.4.0
+[6.957s] -- Detecting C compiler ABI info
+[7.696s] -- Detecting C compiler ABI info - done
+[7.716s] -- Check for working C compiler: /usr/bin/cc - skipped
+[7.717s] -- Detecting C compile features
+[7.719s] -- Detecting C compile features - done
+[7.726s] -- Detecting CXX compiler ABI info
+[8.178s] -- Detecting CXX compiler ABI info - done
+[8.196s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[8.196s] -- Detecting CXX compile features
+[8.201s] -- Detecting CXX compile features - done
+[8.203s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.585s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[9.044s] -- Configuring done
+[9.061s] -- Generating done
+[9.070s] -- Build files have been written to: /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config
+[9.083s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_moveit_config -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config
+[9.087s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config -- -j12 -l12
+[9.181s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config -- -j12 -l12
+[9.185s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config
+[9.201s] -- Install configuration: ""
+[9.201s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config
+[9.205s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/moveit_controllers.yaml
+[9.205s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/dg4f_moveit.rviz
+[9.205s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/ompl_planning.yaml
+[9.206s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/ompl_planning_jazzy.yaml
+[9.206s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/kinematics.yaml
+[9.206s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/joint_limits.yaml
+[9.207s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/config/kinematics_jazzy.yaml
+[9.207s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/launch
+[9.209s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/launch/dg4f_moveit.launch.py
+[9.209s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/srdf
+[9.210s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/srdf/dg4f.srdf
+[9.213s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/ament_index/resource_index/package_run_dependencies/dg4f_moveit_config
+[9.214s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/ament_index/resource_index/parent_prefix_path/dg4f_moveit_config
+[9.216s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/environment/ament_prefix_path.sh
+[9.216s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/environment/ament_prefix_path.dsv
+[9.216s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/environment/path.sh
+[9.217s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/environment/path.dsv
+[9.217s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/local_setup.bash
+[9.218s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/local_setup.sh
+[9.219s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/local_setup.zsh
+[9.219s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/local_setup.dsv
+[9.219s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/package.dsv
+[9.223s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/ament_index/resource_index/packages/dg4f_moveit_config
+[9.225s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/cmake/dg4f_moveit_configConfig.cmake
+[9.225s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/cmake/dg4f_moveit_configConfig-version.cmake
+[9.226s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config/share/dg4f_moveit_config/package.xml
+[9.234s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/opt/ros/humble PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_moveit_config

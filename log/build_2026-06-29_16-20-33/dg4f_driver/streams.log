@@ -1,0 +1,41 @@
+[0.799s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver -- -j12 -l12
+[1.038s] [35m[1mConsolidate compiler generated dependencies of target dg4f_operator_driver[0m
+[1.120s] [100%] Built target dg4f_operator_driver
+[1.152s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver -- -j12 -l12
+[1.156s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver
+[1.178s] -- Install configuration: ""
+[1.180s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_operator_driver
+[1.180s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_pid_test.py
+[1.181s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_pid_all_test.py
+[1.181s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_pid_controller.yaml
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_mock_controller.yaml
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_effort_controller.yaml
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_controller.yaml
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_ft_broadcaster.yaml
+[1.182s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_pid_all_controller.yaml
+[1.183s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf
+[1.183s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf/dg4f_ros2_control.xacro
+[1.183s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf/dg4f_mock.xacro
+[1.184s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch
+[1.184s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_pid_controller.launch.py
+[1.185s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_driver.launch.py
+[1.185s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_mock.launch.py
+[1.186s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_pid_all_controller.launch.py
+[1.186s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_effort_controller.launch.py
+[1.186s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/package_run_dependencies/dg4f_driver
+[1.186s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/parent_prefix_path/dg4f_driver
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/ament_prefix_path.sh
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/ament_prefix_path.dsv
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/path.sh
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/path.dsv
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.bash
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.sh
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.zsh
+[1.187s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.dsv
+[1.188s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.dsv
+[1.190s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/packages/dg4f_driver
+[1.190s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/cmake/dg4f_driverConfig.cmake
+[1.191s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/cmake/dg4f_driverConfig-version.cmake
+[1.191s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.xml
+[1.196s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver

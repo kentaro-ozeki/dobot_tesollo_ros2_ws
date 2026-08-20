@@ -1,0 +1,37 @@
+[35m[1mConsolidate compiler generated dependencies of target dg4f_operator_driver[0m
+[100%] Built target dg4f_operator_driver
+-- Install configuration: ""
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_operator_driver
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_pid_test.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/dg4f_driver/dg4f_pid_all_test.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_pid_controller.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_mock_controller.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_effort_controller.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_controller.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_ft_broadcaster.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/config/dg4f_pid_all_controller.yaml
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf/dg4f_ros2_control.xacro
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/urdf/dg4f_mock.xacro
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_pid_controller.launch.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_driver.launch.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_mock.launch.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_pid_all_controller.launch.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/launch/dg4f_effort_controller.launch.py
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/package_run_dependencies/dg4f_driver
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/parent_prefix_path/dg4f_driver
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/path.sh
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/environment/path.dsv
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.bash
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.sh
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.zsh
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/local_setup.dsv
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.dsv
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/ament_index/resource_index/packages/dg4f_driver
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/cmake/dg4f_driverConfig.cmake
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/cmake/dg4f_driverConfig-version.cmake
+-- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.xml

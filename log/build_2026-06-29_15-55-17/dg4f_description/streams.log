@@ -1,0 +1,53 @@
+[3.134s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dg4f_description build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/install.log --single-version-externally-managed install_data
+[3.773s] running egg_info
+[3.774s] creating ../../../build/dg4f_description/dg4f_description.egg-info
+[3.775s] writing ../../../build/dg4f_description/dg4f_description.egg-info/PKG-INFO
+[3.776s] writing dependency_links to ../../../build/dg4f_description/dg4f_description.egg-info/dependency_links.txt
+[3.776s] writing entry points to ../../../build/dg4f_description/dg4f_description.egg-info/entry_points.txt
+[3.777s] writing requirements to ../../../build/dg4f_description/dg4f_description.egg-info/requires.txt
+[3.777s] writing top-level names to ../../../build/dg4f_description/dg4f_description.egg-info/top_level.txt
+[3.778s] writing manifest file '../../../build/dg4f_description/dg4f_description.egg-info/SOURCES.txt'
+[3.781s] reading manifest file '../../../build/dg4f_description/dg4f_description.egg-info/SOURCES.txt'
+[3.783s] writing manifest file '../../../build/dg4f_description/dg4f_description.egg-info/SOURCES.txt'
+[3.783s] running build
+[3.783s] running build_py
+[3.784s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build
+[3.786s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build/lib
+[3.787s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build/lib/dg4f_description
+[3.788s] copying dg4f_description/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build/lib/dg4f_description
+[3.788s] running install
+[3.789s] running install_lib
+[3.790s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages/dg4f_description
+[3.790s] copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build/lib/dg4f_description/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages/dg4f_description
+[3.791s] byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages/dg4f_description/__init__.py to __init__.cpython-310.pyc
+[3.792s] running install_data
+[3.795s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/ament_index
+[3.795s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/ament_index/resource_index
+[3.796s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/ament_index/resource_index/packages
+[3.797s] copying resource/dg4f_description -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/ament_index/resource_index/packages
+[3.797s] copying package.xml -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description
+[3.797s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/launch
+[3.800s] copying launch/dg4f_display.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/launch
+[3.800s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/urdf
+[3.800s] copying urdf/dg4f.urdf -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/urdf
+[3.801s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/config
+[3.804s] copying config/dg4f_display.rviz -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/config
+[3.804s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes
+[3.804s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.805s] copying meshes/dg4f/DG_F_L0_1.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.805s] copying meshes/dg4f/DG_F_L0_2.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.805s] copying meshes/dg4f/DG_F_L1.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.809s] copying meshes/dg4f/DG_F_L_FB_1.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.810s] copying meshes/dg4f/l_dg_mount.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.811s] copying meshes/dg4f/DG_F_P.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.817s] copying meshes/dg4f/DG_F_L_FB_2.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.819s] copying meshes/dg4f/DG_F_L3.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.819s] copying meshes/dg4f/DG_F_P_LOGO.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.820s] copying meshes/dg4f/l_dg_mount_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.820s] copying meshes/dg4f/DG_F_L2.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.821s] copying meshes/dg4f/DG_F_L4.stl -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/meshes/dg4f
+[3.825s] running install_egg_info
+[3.828s] Copying ../../../build/dg4f_description/dg4f_description.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages/dg4f_description-0.0.1-py3.10.egg-info
+[3.838s] running install_scripts
+[3.899s] writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/install.log'
+[4.012s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description' returned '0': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dg4f_description build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/install.log --single-version-externally-managed install_data

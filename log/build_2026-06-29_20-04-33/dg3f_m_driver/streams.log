@@ -1,0 +1,107 @@
+[0.399s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg3f_m_ros2/dg3f_m_driver -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver
+[0.577s] -- The C compiler identification is GNU 11.4.0
+[1.198s] -- The CXX compiler identification is GNU 11.4.0
+[1.587s] -- Detecting C compiler ABI info
+[1.837s] -- Detecting C compiler ABI info - done
+[1.849s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.849s] -- Detecting C compile features
+[1.850s] -- Detecting C compile features - done
+[1.855s] -- Detecting CXX compiler ABI info
+[2.127s] -- Detecting CXX compiler ABI info - done
+[2.138s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.138s] -- Detecting CXX compile features
+[2.139s] -- Detecting CXX compile features - done
+[2.148s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.405s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.583s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[2.819s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.832s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.855s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.878s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.911s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.004s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.011s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.617s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.269s] -- Found FastRTPS: /opt/ros/humble/include  
+[9.405s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.427s] -- Looking for pthread.h
+[9.621s] -- Looking for pthread.h - found
+[9.622s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[9.821s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[9.822s] -- Found Threads: TRUE  
+[9.901s] -- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[9.941s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[11.405s] [33mCMake Warning at CMakeLists.txt:17 (message):
+[11.405s]   delto_hardware was not found.  Build will continue, but launches using
+[11.405s]   delto_hardware/SystemInterface (e.g.  dg3f_m_driver.launch.py) require that
+[11.405s]   package at runtime.
+[11.405s] 
+[11.405s] [0m
+[11.418s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[11.562s] -- Added test 'copyright' to check source files copyright and LICENSE
+[11.568s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.568s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg3f_m_ros2/dg3f_m_driver/include>
+[11.568s] -- Configured cppcheck exclude dirs and/or files: 
+[11.571s] -- Added test 'flake8' to check Python code syntax and style conventions
+[11.573s] -- Added test 'lint_cmake' to check CMake code style
+[11.575s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[11.579s] -- Added test 'uncrustify' to check C / C++ code style
+[11.580s] -- Configured uncrustify additional arguments: 
+[11.582s] -- Added test 'xmllint' to check XML markup files
+[11.586s] -- Configuring done
+[11.623s] -- Generating done
+[11.633s] -- Build files have been written to: /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver
+[11.654s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg3f_m_ros2/dg3f_m_driver -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver
+[11.657s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver -- -j12 -l12
+[11.758s] [ 16%] [32mBuilding CXX object CMakeFiles/dg3f_m_test_cpp.dir/src/dg3f_m_test.cpp.o[0m
+[11.758s] [ 50%] [32mBuilding CXX object CMakeFiles/dg3f_m_operator_driver.dir/src/dg3f_m_operator_driver.cpp.o[0m
+[11.759s] [ 50%] [32mBuilding CXX object CMakeFiles/dg3f_m_operator_test_cpp.dir/src/dg3f_m_operator_test.cpp.o[0m
+[19.470s] [ 66%] [32m[1mLinking CXX executable dg3f_m_operator_test_cpp[0m
+[19.537s] [ 83%] [32m[1mLinking CXX executable dg3f_m_test_cpp[0m
+[19.887s] [ 83%] Built target dg3f_m_operator_test_cpp
+[19.943s] [ 83%] Built target dg3f_m_test_cpp
+[28.294s] [100%] [32m[1mLinking CXX executable dg3f_m_operator_driver[0m
+[28.928s] [100%] Built target dg3f_m_operator_driver
+[28.947s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver -- -j12 -l12
+[28.951s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver
+[28.962s] -- Install configuration: ""
+[28.963s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_operator_driver
+[28.972s] -- Set runtime path of "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_operator_driver" to ""
+[28.972s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config
+[28.974s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_pid_all_controller.yaml
+[28.974s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_controller.yaml
+[28.975s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_mock_controller.yaml
+[28.975s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_effort_controller.yaml
+[28.975s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_ft_broadcaster.yaml
+[28.975s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/config/dg3f_m_pid_controller.yaml
+[28.975s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/urdf
+[28.976s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/urdf/dg3f_m_mock.xacro
+[28.976s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/urdf/dg3f_m_ros2_control.xacro
+[28.977s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch
+[28.977s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch/dg3f_m_driver.launch.py
+[28.978s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch/dg3f_m_effort_controller.launch.py
+[28.978s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch/dg3f_m_pid_all_controller.launch.py
+[28.979s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch/dg3f_m_mock.launch.py
+[28.979s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/launch/dg3f_m_pid_controller.launch.py
+[28.980s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_jtc_test.py
+[28.980s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_jtc_action_test.py
+[28.980s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_operator_test.py
+[28.980s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_effort_test.py
+[28.981s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_pid_test.py
+[28.981s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/lib/dg3f_m_driver/dg3f_m_pid_all_test.py
+[28.984s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/ament_index/resource_index/package_run_dependencies/dg3f_m_driver
+[28.985s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/ament_index/resource_index/parent_prefix_path/dg3f_m_driver
+[28.987s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/environment/ament_prefix_path.sh
+[28.987s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/environment/ament_prefix_path.dsv
+[28.987s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/environment/path.sh
+[28.988s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/environment/path.dsv
+[28.988s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/local_setup.bash
+[28.989s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/local_setup.sh
+[28.989s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/local_setup.zsh
+[28.990s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/local_setup.dsv
+[28.990s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/package.dsv
+[28.993s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/ament_index/resource_index/packages/dg3f_m_driver
+[28.994s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/cmake/dg3f_m_driverConfig.cmake
+[28.995s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/cmake/dg3f_m_driverConfig-version.cmake
+[28.995s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/package.xml
+[29.000s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_driver

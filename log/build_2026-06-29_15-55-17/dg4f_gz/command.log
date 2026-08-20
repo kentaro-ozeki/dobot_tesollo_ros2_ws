@@ -1,0 +1,1 @@
+Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_gz -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz

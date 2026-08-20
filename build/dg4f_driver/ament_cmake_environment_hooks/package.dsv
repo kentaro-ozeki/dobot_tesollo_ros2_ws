@@ -1,0 +1,4 @@
+source;share/dg4f_driver/local_setup.bash
+source;share/dg4f_driver/local_setup.dsv
+source;share/dg4f_driver/local_setup.sh
+source;share/dg4f_driver/local_setup.zsh

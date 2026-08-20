@@ -1,0 +1,12 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_driver/share/dg3f_m_driver/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit/share/cr5_moveit/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit/share/nova2_moveit/package.sh"
+. "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit/share/nova5_moveit/package.sh"

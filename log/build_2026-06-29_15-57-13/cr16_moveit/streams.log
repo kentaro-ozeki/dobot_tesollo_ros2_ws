@@ -1,0 +1,43 @@
+[0.276s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit -- -j12 -l12
+[0.672s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit -- -j12 -l12
+[0.673s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit
+[0.729s] -- Install configuration: ""
+[0.731s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/ament_index/resource_index/package_run_dependencies/cr16_moveit
+[0.733s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/ament_index/resource_index/parent_prefix_path/cr16_moveit
+[0.740s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/environment/ament_prefix_path.sh
+[0.740s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/environment/ament_prefix_path.dsv
+[0.741s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/environment/path.sh
+[0.741s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/environment/path.dsv
+[0.741s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/local_setup.bash
+[0.742s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/local_setup.sh
+[0.742s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/local_setup.zsh
+[0.742s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/local_setup.dsv
+[0.742s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/package.dsv
+[0.743s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/ament_index/resource_index/packages/cr16_moveit
+[0.743s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/cmake/cr16_moveitConfig.cmake
+[0.743s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/cmake/cr16_moveitConfig-version.cmake
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/package.xml
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/warehouse_db.launch.py
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/setup_assistant.launch.py
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/rsp.launch.py
+[0.744s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/move_group.launch.py
+[0.749s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/moveit_gazebo.launch.py
+[0.749s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/spawn_controllers.launch.py
+[0.750s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/demo.launch.py
+[0.750s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/static_virtual_joint_tfs.launch.py
+[0.751s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/moveit_rviz.launch.py
+[0.752s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/launch/dobot_moveit.launch.py
+[0.758s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config
+[0.758s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/moveit_controllers.yaml
+[0.758s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/pilz_cartesian_limits.yaml
+[0.759s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/cr16_robot.srdf
+[0.759s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/moveit.rviz
+[0.759s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/initial_positions.yaml
+[0.760s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/ros2_controllers.yaml
+[0.760s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/kinematics.yaml
+[0.760s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/cr16_robot.urdf.xacro
+[0.761s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/joint_limits.yaml
+[0.761s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/config/cr16_robot.ros2_control.xacro
+[0.761s] -- Up-to-date: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit/share/cr16_moveit/.setup_assistant
+[0.795s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr16_moveit

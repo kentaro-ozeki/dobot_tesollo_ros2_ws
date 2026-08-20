@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info
+writing ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/PKG-INFO
+writing dependency_links to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/dependency_links.txt
+writing entry points to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/entry_points.txt
+writing requirements to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/requires.txt
+writing top-level names to ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/top_level.txt
+writing manifest file '../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/SOURCES.txt'
+reading manifest file '../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/SOURCES.txt'
+writing manifest file '../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell
+copying cr5_dg4f_cell/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell
+copying cr5_dg4f_cell/continuous_cell.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell
+running install
+running install_lib
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell
+copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell
+copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build/lib/cr5_dg4f_cell/continuous_cell.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell
+byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell/continuous_cell.py to continuous_cell.cpython-310.pyc
+running install_data
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/ament_index
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/ament_index/resource_index
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/ament_index/resource_index/packages
+copying resource/cr5_dg4f_cell -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/ament_index/resource_index/packages
+copying package.xml -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/launch
+copying launch/cr5_dg4f_gazebo.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/launch
+copying launch/cr5_dg4f_rsp.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/launch
+copying launch/cr5_dg4f_continuous.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/launch
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/urdf
+copying urdf/cr5_dg4f.urdf.xacro -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/urdf
+running install_egg_info
+Copying ../../build/cr5_dg4f_cell/cr5_dg4f_cell.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages/cr5_dg4f_cell-0.0.1-py3.10.egg-info
+running install_scripts
+Installing continuous_cell script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/cr5_dg4f_cell
+writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/install.log'

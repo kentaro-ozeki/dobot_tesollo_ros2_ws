@@ -1,0 +1,8 @@
+source;share/dg4f_moveit_config/hook/cmake_prefix_path.ps1
+source;share/dg4f_moveit_config/hook/cmake_prefix_path.dsv
+source;share/dg4f_moveit_config/hook/cmake_prefix_path.sh
+source;share/dg4f_moveit_config/local_setup.bash
+source;share/dg4f_moveit_config/local_setup.dsv
+source;share/dg4f_moveit_config/local_setup.ps1
+source;share/dg4f_moveit_config/local_setup.sh
+source;share/dg4f_moveit_config/local_setup.zsh

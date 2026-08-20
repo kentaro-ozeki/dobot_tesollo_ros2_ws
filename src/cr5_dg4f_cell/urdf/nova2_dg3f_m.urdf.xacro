@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<robot name="nova2_dg3f_m" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="use_gazebo_model" default="true"/>
+  <xacro:arg name="mount_xyz" default="0 0.088004 0"/>
+  <xacro:arg name="mount_rpy" default="-1.5708 0 0"/>
+
+  <!-- MoveIt usage: dobot_rviz URDF, Gazebo usage: cra_description Xacro -->
+  <xacro:if value="$(arg use_gazebo_model)">
+    <xacro:include filename="$(find cra_description)/urdf/nova2_robot.xacro"/>
+  </xacro:if>
+
+  <xacro:unless value="$(arg use_gazebo_model)">
+    <xacro:include filename="$(find dobot_rviz)/urdf/nova2_robot.urdf"/>
+  </xacro:unless>
+
+  <xacro:include filename="$(find dg3f_m_description)/urdf/dg3f_m.urdf"/>
+
+  <joint name="nova2_link5_to_dg3f_m_mount" type="fixed">
+    <parent link="Link5"/>
+    <child link="l_dg_mount"/>
+    <origin xyz="$(arg mount_xyz)" rpy="$(arg mount_rpy)"/>
+  </joint>
+</robot>

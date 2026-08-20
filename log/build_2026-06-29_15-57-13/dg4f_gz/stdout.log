@@ -1,0 +1,31 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/dg4f_gz_test_cpp.dir/src/dg4f_gz_test.cpp.o[0m
+[100%] [32m[1mLinking CXX executable dg4f_gz_test_cpp[0m
+[100%] Built target dg4f_gz_test_cpp
+-- Install configuration: ""
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test_cpp
+-- Set runtime path of "/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test_cpp" to ""
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/world.sdf
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/dg4f_gz_controller_.yaml
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/dg4f_gz_controller.yaml
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/config/gui.config
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/urdf
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/urdf/dg4f_gz.xacro
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/launch
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/launch/dg4f_gz.launch.py
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/lib/dg4f_gz/dg4f_gz_test.py
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/package_run_dependencies/dg4f_gz
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/parent_prefix_path/dg4f_gz
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/ament_prefix_path.sh
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/ament_prefix_path.dsv
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/path.sh
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/environment/path.dsv
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.bash
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.sh
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.zsh
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/local_setup.dsv
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/package.dsv
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/ament_index/resource_index/packages/dg4f_gz
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/cmake/dg4f_gzConfig.cmake
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/cmake/dg4f_gzConfig-version.cmake
+-- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz/share/dg4f_gz/package.xml

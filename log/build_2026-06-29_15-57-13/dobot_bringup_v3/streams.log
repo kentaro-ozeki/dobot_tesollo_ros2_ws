@@ -1,0 +1,46 @@
+[1.161s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3 LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup_v3 build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/install.log --single-version-externally-managed install_data
+[1.513s] running egg_info
+[1.514s] creating ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info
+[1.516s] writing ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/PKG-INFO
+[1.517s] writing dependency_links to ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/dependency_links.txt
+[1.517s] writing entry points to ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/entry_points.txt
+[1.517s] writing requirements to ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/requires.txt
+[1.518s] writing top-level names to ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/top_level.txt
+[1.518s] writing manifest file '../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/SOURCES.txt'
+[1.520s] reading manifest file '../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/SOURCES.txt'
+[1.522s] writing manifest file '../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info/SOURCES.txt'
+[1.522s] running build
+[1.523s] running build_py
+[1.523s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build
+[1.523s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib
+[1.524s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3
+[1.524s] copying dobot_bringup_v3/dobot_api.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3
+[1.525s] copying dobot_bringup_v3/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3
+[1.525s] copying dobot_bringup_v3/dobot_bringup.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3
+[1.525s] copying dobot_bringup_v3/feedback.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3
+[1.526s] running install
+[1.526s] running install_lib
+[1.528s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3
+[1.528s] copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3/dobot_api.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3
+[1.529s] copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3
+[1.529s] copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3/dobot_bringup.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3
+[1.529s] copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build/lib/dobot_bringup_v3/feedback.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3
+[1.530s] byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3/dobot_api.py to dobot_api.cpython-310.pyc
+[1.538s] byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3/__init__.py to __init__.cpython-310.pyc
+[1.539s] byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3/dobot_bringup.py to dobot_bringup.cpython-310.pyc
+[1.545s] byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3/feedback.py to feedback.cpython-310.pyc
+[1.548s] running install_data
+[1.548s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/ament_index
+[1.549s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/ament_index/resource_index
+[1.550s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/ament_index/resource_index/packages
+[1.552s] copying resource/dobot_bringup_v3 -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/ament_index/resource_index/packages
+[1.552s] copying package.xml -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3
+[1.552s] creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/launch
+[1.554s] copying launch/dobot_bringup_ros2.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/launch
+[1.554s] running install_egg_info
+[1.558s] Copying ../../../build/dobot_bringup_v3/dobot_bringup_v3.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages/dobot_bringup_v3-0.0.0-py3.10.egg-info
+[1.561s] running install_scripts
+[1.594s] Installing dobot_bringup script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/dobot_bringup_v3
+[1.595s] Installing feedback script to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/dobot_bringup_v3
+[1.595s] writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/install.log'
+[1.648s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3 LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup_v3 build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/install.log --single-version-externally-managed install_data

@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-9ac19e9adacad880e3c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "dg4f_driver",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "dg4f_driver_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dg4f_driver_uninstall-ecf0476f981ab76b7b8b.json",
+					"name" : "dg4f_driver_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dg4f_operator_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dg4f_operator_driver-65ac56e7a52b2857422b.json",
+					"name" : "dg4f_operator_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-cc4ebd066bce1777f434.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver",
+		"source" : "/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_driver"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

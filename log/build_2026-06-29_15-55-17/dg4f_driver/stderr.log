@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:12 (find_package):
+  By not providing "Finddelto_hardware.cmake" in CMAKE_MODULE_PATH this
+  project has asked CMake to find a package configuration file provided by
+  "delto_hardware", but CMake did not find one.
+
+  Could not find a package configuration file provided by "delto_hardware"
+  with any of the following names:
+
+    delto_hardwareConfig.cmake
+    delto_hardware-config.cmake
+
+  Add the installation prefix of "delto_hardware" to CMAKE_PREFIX_PATH or set
+  "delto_hardware_DIR" to a directory containing one of the above files.  If
+  "delto_hardware" provides a separate development package or SDK, be sure it
+  has been installed.
+
+[0m

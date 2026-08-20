@@ -1,0 +1,703 @@
+[0.629s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-up-to', 'cr5_dg4f_cell']
+[0.630s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=['cr5_dg4f_cell'], packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74601d357d90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74601d315480>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74601d315480>>, mixin_verb=('build',))
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.882s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.882s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tech_ozeki/dobot_tesollo_ros2_ws'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['ignore', 'ignore_ament_install']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'ignore'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'ignore_ament_install'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['colcon_pkg']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'colcon_pkg'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['colcon_meta']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'colcon_meta'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['ros']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'ros'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['cmake', 'python']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'cmake'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'python'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extensions ['python_setup_py']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3) by extension 'python_setup_py'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extension 'ignore'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extension 'ignore_ament_install'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extensions ['colcon_pkg']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extension 'colcon_pkg'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extensions ['colcon_meta']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extension 'colcon_meta'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extensions ['ros']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr10_moveit) by extension 'ros'
+[0.912s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr10_moveit' with type 'ros.ament_cmake' and name 'cr10_moveit'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extension 'ignore'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extension 'ignore_ament_install'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extensions ['colcon_pkg']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extension 'colcon_pkg'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extensions ['colcon_meta']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extension 'colcon_meta'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extensions ['ros']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr12_moveit) by extension 'ros'
+[0.914s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr12_moveit' with type 'ros.ament_cmake' and name 'cr12_moveit'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extension 'ignore'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extension 'ignore_ament_install'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extensions ['colcon_pkg']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extension 'colcon_pkg'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extensions ['colcon_meta']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extension 'colcon_meta'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extensions ['ros']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr16_moveit) by extension 'ros'
+[0.916s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr16_moveit' with type 'ros.ament_cmake' and name 'cr16_moveit'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extension 'ignore'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extension 'ignore_ament_install'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extensions ['colcon_pkg']
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extension 'colcon_pkg'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extensions ['colcon_meta']
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extension 'colcon_meta'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extensions ['ros']
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr3_moveit) by extension 'ros'
+[0.919s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr3_moveit' with type 'ros.ament_cmake' and name 'cr3_moveit'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extension 'ignore'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extension 'ignore_ament_install'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extensions ['colcon_pkg']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extension 'colcon_pkg'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extensions ['colcon_meta']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extension 'colcon_meta'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extensions ['ros']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr5_moveit) by extension 'ros'
+[0.920s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr5_moveit' with type 'ros.ament_cmake' and name 'cr5_moveit'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extension 'ignore'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extension 'ignore_ament_install'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extensions ['colcon_pkg']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extension 'colcon_pkg'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extensions ['colcon_meta']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extension 'colcon_meta'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extensions ['ros']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cr7_moveit) by extension 'ros'
+[0.922s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cr7_moveit' with type 'ros.ament_cmake' and name 'cr7_moveit'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extensions ['ignore', 'ignore_ament_install']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extension 'ignore'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extension 'ignore_ament_install'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extensions ['colcon_pkg']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extension 'colcon_pkg'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extensions ['colcon_meta']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extension 'colcon_meta'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extensions ['ros']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/cra_description) by extension 'ros'
+[0.923s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/cra_description' with type 'ros.ament_cmake' and name 'cra_description'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extensions ['ignore', 'ignore_ament_install']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extension 'ignore'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extension 'ignore_ament_install'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extensions ['colcon_pkg']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extension 'colcon_pkg'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extensions ['colcon_meta']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extension 'colcon_meta'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extensions ['ros']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3) by extension 'ros'
+[0.925s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3' with type 'ros.ament_python' and name 'dobot_bringup_v3'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extension 'ignore'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extension 'ignore_ament_install'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extensions ['colcon_pkg']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extension 'colcon_pkg'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extensions ['colcon_meta']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extension 'colcon_meta'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extensions ['ros']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_demo) by extension 'ros'
+[0.946s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_demo' with type 'ros.ament_python' and name 'dobot_demo'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extension 'ignore'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extension 'ignore_ament_install'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extensions ['colcon_pkg']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extension 'colcon_pkg'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extensions ['colcon_meta']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extension 'colcon_meta'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extensions ['ros']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_gazebo) by extension 'ros'
+[0.948s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_gazebo' with type 'ros.ament_cmake' and name 'dobot_gazebo'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extension 'ignore'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extension 'ignore_ament_install'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extensions ['colcon_pkg']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extension 'colcon_pkg'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extensions ['colcon_meta']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extension 'colcon_meta'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extensions ['ros']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_moveit) by extension 'ros'
+[0.950s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_moveit' with type 'ros.ament_python' and name 'dobot_moveit'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extensions ['ignore', 'ignore_ament_install']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extension 'ignore'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extension 'ignore_ament_install'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extensions ['colcon_pkg']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extension 'colcon_pkg'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extensions ['colcon_meta']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extension 'colcon_meta'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extensions ['ros']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3) by extension 'ros'
+[0.951s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3' with type 'ros.ament_cmake' and name 'dobot_msgs_v3'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extensions ['ignore', 'ignore_ament_install']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extension 'ignore'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extension 'ignore_ament_install'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extensions ['colcon_pkg']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extension 'colcon_pkg'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extensions ['colcon_meta']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extension 'colcon_meta'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extensions ['ros']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/dobot_rviz) by extension 'ros'
+[0.953s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/dobot_rviz' with type 'ros.ament_cmake' and name 'dobot_rviz'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['ignore', 'ignore_ament_install']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'ignore'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'ignore_ament_install'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['colcon_pkg']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'colcon_pkg'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['colcon_meta']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'colcon_meta'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['ros']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'ros'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['cmake', 'python']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'cmake'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'python'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extensions ['python_setup_py']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/image) by extension 'python_setup_py'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extension 'ignore'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extension 'ignore_ament_install'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extensions ['colcon_pkg']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extension 'colcon_pkg'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extensions ['colcon_meta']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extension 'colcon_meta'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extensions ['ros']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova2_moveit) by extension 'ros'
+[0.956s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/nova2_moveit' with type 'ros.ament_cmake' and name 'nova2_moveit'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extension 'ignore'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extension 'ignore_ament_install'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extensions ['colcon_pkg']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extension 'colcon_pkg'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extensions ['colcon_meta']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extension 'colcon_meta'
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extensions ['ros']
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/nova5_moveit) by extension 'ros'
+[0.957s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/nova5_moveit' with type 'ros.ament_cmake' and name 'nova5_moveit'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extensions ['ignore', 'ignore_ament_install']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extension 'ignore'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extension 'ignore_ament_install'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extensions ['colcon_pkg']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extension 'colcon_pkg'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extensions ['colcon_meta']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extension 'colcon_meta'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extensions ['ros']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/DOBOT_6Axis_ROS2_V3/servo_action) by extension 'ros'
+[0.958s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DOBOT_6Axis_ROS2_V3/servo_action' with type 'ros.ament_python' and name 'servo_action'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extensions ['ignore', 'ignore_ament_install']
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extension 'ignore'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extension 'ignore_ament_install'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extensions ['colcon_pkg']
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extension 'colcon_pkg'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extensions ['colcon_meta']
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extension 'colcon_meta'
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extensions ['ros']
+[0.959s] Level 1:colcon.colcon_core.package_identification:_identify(src/cr5_dg4f_cell) by extension 'ros'
+[0.961s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cr5_dg4f_cell' with type 'ros.ament_python' and name 'cr5_dg4f_cell'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'ignore'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'ignore_ament_install'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['colcon_pkg']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'colcon_pkg'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['colcon_meta']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'colcon_meta'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['ros']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'ros'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['cmake', 'python']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'cmake'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'python'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extensions ['python_setup_py']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2) by extension 'python_setup_py'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extensions ['ignore', 'ignore_ament_install']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extension 'ignore'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extension 'ignore_ament_install'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extensions ['colcon_pkg']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extension 'colcon_pkg'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extensions ['colcon_meta']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extension 'colcon_meta'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extensions ['ros']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_description) by extension 'ros'
+[0.964s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dg4f_ros2/dg4f_description' with type 'ros.ament_python' and name 'dg4f_description'
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extension 'ignore'
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extension 'ignore_ament_install'
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extensions ['colcon_pkg']
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extension 'colcon_pkg'
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extensions ['colcon_meta']
+[0.964s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extension 'colcon_meta'
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extensions ['ros']
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_driver) by extension 'ros'
+[0.965s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dg4f_ros2/dg4f_driver' with type 'ros.ament_cmake' and name 'dg4f_driver'
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extension 'ignore'
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extension 'ignore_ament_install'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extensions ['colcon_pkg']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extension 'colcon_pkg'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extensions ['colcon_meta']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extension 'colcon_meta'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extensions ['ros']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_gz) by extension 'ros'
+[0.966s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dg4f_ros2/dg4f_gz' with type 'ros.ament_cmake' and name 'dg4f_gz'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extension 'ignore'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extension 'ignore_ament_install'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extensions ['colcon_pkg']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extension 'colcon_pkg'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extensions ['colcon_meta']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extension 'colcon_meta'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extensions ['ros']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dg4f_ros2/dg4f_moveit_config) by extension 'ros'
+[0.968s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dg4f_ros2/dg4f_moveit_config' with type 'ros.ament_cmake' and name 'dg4f_moveit_config'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.968s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.969s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.969s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.969s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.969s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.010s] INFO:colcon.colcon_core.package_selection:Skipping package 'nova5_moveit' in 'src/DOBOT_6Axis_ROS2_V3/nova5_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'nova2_moveit' in 'src/DOBOT_6Axis_ROS2_V3/nova2_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'dobot_gazebo' in 'src/DOBOT_6Axis_ROS2_V3/dobot_gazebo'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'dg4f_moveit_config' in 'src/dg4f_ros2/dg4f_moveit_config'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr7_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr7_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr5_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr5_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr3_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr3_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr16_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr16_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr12_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr12_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'cr10_moveit' in 'src/DOBOT_6Axis_ROS2_V3/cr10_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'servo_action' in 'src/DOBOT_6Axis_ROS2_V3/servo_action'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'dobot_moveit' in 'src/DOBOT_6Axis_ROS2_V3/dobot_moveit'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'dobot_demo' in 'src/DOBOT_6Axis_ROS2_V3/dobot_demo'
+[1.011s] INFO:colcon.colcon_core.package_selection:Skipping package 'dg4f_gz' in 'src/dg4f_ros2/dg4f_gz'
+[1.011s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.011s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.034s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 21 installed packages in /home/tech_ozeki/dobot_tesollo_ros2_ws/install
+[1.037s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 416 installed packages in /opt/ros/humble
+[1.041s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.131s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'cra_description' is in: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description
+	'dg4f_description' is in: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description
+	'dobot_rviz' is in: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz
+	'dg4f_driver' is in: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding cra_description dg4f_description dg4f_driver dobot_rviz
+
+This may be promoted to an error in a future release of colcon-override-check.
+[1.133s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_args' from command line to 'None'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_target' from command line to 'None'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.134s] Level 5:colcon.colcon_core.verb:set package 'cra_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.134s] DEBUG:colcon.colcon_core.verb:Building package 'cra_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/cra_description', 'symlink_install': False, 'test_result_base': None}
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_args' from command line to 'None'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_target' from command line to 'None'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.135s] Level 5:colcon.colcon_core.verb:set package 'dg4f_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.135s] DEBUG:colcon.colcon_core.verb:Building package 'dg4f_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description', 'symlink_install': False, 'test_result_base': None}
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_args' from command line to 'None'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_target' from command line to 'None'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_clean_first' from command line to 'False'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'cmake_force_configure' from command line to 'False'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'ament_cmake_args' from command line to 'None'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[1.136s] Level 5:colcon.colcon_core.verb:set package 'dg4f_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.136s] DEBUG:colcon.colcon_core.verb:Building package 'dg4f_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_driver', 'symlink_install': False, 'test_result_base': None}
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_args' from command line to 'None'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_target' from command line to 'None'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_clean_cache' from command line to 'False'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_clean_first' from command line to 'False'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'cmake_force_configure' from command line to 'False'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'ament_cmake_args' from command line to 'None'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'catkin_cmake_args' from command line to 'None'
+[1.137s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs_v3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.137s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_msgs_v3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3', 'symlink_install': False, 'test_result_base': None}
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_args' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_target' from command line to 'None'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.138s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_clean_cache' from command line to 'False'
+[1.139s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_clean_first' from command line to 'False'
+[1.140s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'cmake_force_configure' from command line to 'False'
+[1.140s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'ament_cmake_args' from command line to 'None'
+[1.140s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'catkin_cmake_args' from command line to 'None'
+[1.140s] Level 5:colcon.colcon_core.verb:set package 'dobot_rviz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.140s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_rviz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_rviz', 'symlink_install': False, 'test_result_base': None}
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_args' from command line to 'None'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_target' from command line to 'None'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_clean_cache' from command line to 'False'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_clean_first' from command line to 'False'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'cmake_force_configure' from command line to 'False'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'ament_cmake_args' from command line to 'None'
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'catkin_cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup_v3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.147s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_bringup_v3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3', 'symlink_install': False, 'test_result_base': None}
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_target' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_clean_cache' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_clean_first' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'cmake_force_configure' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'ament_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'catkin_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'cr5_dg4f_cell' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.148s] DEBUG:colcon.colcon_core.verb:Building package 'cr5_dg4f_cell' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell', 'merge_install': False, 'path': '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/cr5_dg4f_cell', 'symlink_install': False, 'test_result_base': None}
+[1.148s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.151s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.152s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3' with build type 'ament_cmake'
+[1.152s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_msgs_v3'
+[1.159s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.160s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.160s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.174s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/cra_description' with build type 'ament_cmake'
+[1.174s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/cra_description'
+[1.175s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.175s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.184s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description' with build type 'ament_python'
+[1.185s] Level 1:colcon.colcon_core.shell:create_environment_hook('dg4f_description', 'ament_prefix_path')
+[1.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/ament_prefix_path.ps1'
+[1.188s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/ament_prefix_path.dsv'
+[1.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/ament_prefix_path.sh'
+[1.190s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.190s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.200s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_driver' with build type 'ament_cmake'
+[1.201s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_driver'
+[1.202s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.202s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.212s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_rviz' with build type 'ament_cmake'
+[1.213s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_rviz'
+[1.213s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.213s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.245s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3 -- -j12 -l12
+[1.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description -- -j12 -l12
+[2.061s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description'
+[2.062s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.062s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver -- -j12 -l12
+[2.096s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description -- -j12 -l12
+[2.119s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description
+[2.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz -- -j12 -l12
+[2.164s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cra_description)
+[2.167s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description
+[2.171s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description' for CMake module files
+[2.173s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description' for CMake config files
+[2.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('cra_description', 'cmake_prefix_path')
+[2.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.ps1'
+[2.178s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.dsv'
+[2.179s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.sh'
+[2.180s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/bin'
+[2.180s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/lib/pkgconfig/cra_description.pc'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/lib/python3.10/site-packages'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/bin'
+[2.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.ps1'
+[2.183s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.dsv'
+[2.185s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.sh'
+[2.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.bash'
+[2.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.zsh'
+[2.193s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/colcon-core/packages/cra_description)
+[2.195s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cra_description)
+[2.195s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description' for CMake module files
+[2.196s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description' for CMake config files
+[2.197s] Level 1:colcon.colcon_core.shell:create_environment_hook('cra_description', 'cmake_prefix_path')
+[2.197s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.ps1'
+[2.198s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.dsv'
+[2.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/hook/cmake_prefix_path.sh'
+[2.200s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/bin'
+[2.200s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/lib/pkgconfig/cra_description.pc'
+[2.200s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/lib/python3.10/site-packages'
+[2.201s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/bin'
+[2.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.ps1'
+[2.203s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.dsv'
+[2.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.sh'
+[2.205s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.bash'
+[2.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.zsh'
+[2.206s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/colcon-core/packages/cra_description)
+[2.226s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz -- -j12 -l12
+[2.230s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz
+[2.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver -- -j12 -l12
+[2.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver
+[2.284s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_rviz)
+[2.285s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz' for CMake module files
+[2.286s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_rviz
+[2.287s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz' for CMake config files
+[2.290s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_rviz', 'cmake_prefix_path')
+[2.291s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.ps1'
+[2.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.dsv'
+[2.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.sh'
+[2.294s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/bin'
+[2.294s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/lib/pkgconfig/dobot_rviz.pc'
+[2.295s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/lib/python3.10/site-packages'
+[2.295s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/bin'
+[2.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.ps1'
+[2.296s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.dsv'
+[2.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.sh'
+[2.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.bash'
+[2.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.zsh'
+[2.299s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/colcon-core/packages/dobot_rviz)
+[2.300s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_rviz)
+[2.300s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz' for CMake module files
+[2.301s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz' for CMake config files
+[2.301s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_rviz', 'cmake_prefix_path')
+[2.302s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.ps1'
+[2.302s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.dsv'
+[2.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/hook/cmake_prefix_path.sh'
+[2.304s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/bin'
+[2.304s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/lib/pkgconfig/dobot_rviz.pc'
+[2.305s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/lib/python3.10/site-packages'
+[2.305s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/bin'
+[2.306s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.ps1'
+[2.307s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.dsv'
+[2.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.sh'
+[2.310s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.bash'
+[2.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/dobot_rviz/package.zsh'
+[2.311s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz/share/colcon-core/packages/dobot_rviz)
+[2.321s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dg4f_driver)
+[2.322s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver' for CMake module files
+[2.323s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_driver
+[2.324s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver' for CMake config files
+[2.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('dg4f_driver', 'cmake_prefix_path')
+[2.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.ps1'
+[2.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.dsv'
+[2.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.sh'
+[2.329s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib'
+[2.329s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/bin'
+[2.329s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/pkgconfig/dg4f_driver.pc'
+[2.329s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/python3.10/site-packages'
+[2.330s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/bin'
+[2.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.ps1'
+[2.331s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.dsv'
+[2.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.sh'
+[2.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.bash'
+[2.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.zsh'
+[2.334s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/colcon-core/packages/dg4f_driver)
+[2.334s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dg4f_driver)
+[2.335s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver' for CMake module files
+[2.335s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver' for CMake config files
+[2.336s] Level 1:colcon.colcon_core.shell:create_environment_hook('dg4f_driver', 'cmake_prefix_path')
+[2.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.ps1'
+[2.337s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.dsv'
+[2.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/hook/cmake_prefix_path.sh'
+[2.339s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib'
+[2.340s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/bin'
+[2.340s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/pkgconfig/dg4f_driver.pc'
+[2.340s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/lib/python3.10/site-packages'
+[2.340s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/bin'
+[2.341s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.ps1'
+[2.342s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.dsv'
+[2.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.sh'
+[2.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.bash'
+[2.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/dg4f_driver/package.zsh'
+[2.345s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver/share/colcon-core/packages/dg4f_driver)
+[2.696s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3 -- -j12 -l12
+[2.700s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3
+[2.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dg4f_description build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/install.log --single-version-externally-managed install_data
+[3.314s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description' for CMake module files
+[3.315s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/dg4f_ros2/dg4f_description' returned '0': PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dg4f_description build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg4f_description/install.log --single-version-externally-managed install_data
+[3.315s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description' for CMake config files
+[3.318s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib'
+[3.318s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/bin'
+[3.318s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/pkgconfig/dg4f_description.pc'
+[3.318s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages'
+[3.318s] Level 1:colcon.colcon_core.shell:create_environment_hook('dg4f_description', 'pythonpath')
+[3.319s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/pythonpath.ps1'
+[3.320s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/pythonpath.dsv'
+[3.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/hook/pythonpath.sh'
+[3.321s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/bin'
+[3.322s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dg4f_description)
+[3.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.ps1'
+[3.323s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.dsv'
+[3.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.sh'
+[3.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.bash'
+[3.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/dg4f_description/package.zsh'
+[3.327s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/share/colcon-core/packages/dg4f_description)
+[3.329s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_msgs_v3)
+[3.330s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3' for CMake module files
+[3.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_msgs_v3
+[3.332s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3' for CMake config files
+[3.338s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs_v3', 'cmake_prefix_path')
+[3.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.ps1'
+[3.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.dsv'
+[3.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.sh'
+[3.342s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib'
+[3.342s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs_v3', 'ld_library_path_lib')
+[3.343s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.ps1'
+[3.344s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.dsv'
+[3.344s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.sh'
+[3.345s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/bin'
+[3.345s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib/pkgconfig/dobot_msgs_v3.pc'
+[3.345s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib/python3.10/site-packages'
+[3.346s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/bin'
+[3.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.ps1'
+[3.347s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.dsv'
+[3.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.sh'
+[3.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.bash'
+[3.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.zsh'
+[3.349s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/colcon-core/packages/dobot_msgs_v3)
+[3.351s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_msgs_v3)
+[3.352s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3' for CMake module files
+[3.353s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3' for CMake config files
+[3.355s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs_v3', 'cmake_prefix_path')
+[3.356s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.ps1'
+[3.357s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.dsv'
+[3.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/cmake_prefix_path.sh'
+[3.359s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib'
+[3.359s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs_v3', 'ld_library_path_lib')
+[3.359s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.ps1'
+[3.360s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.dsv'
+[3.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/hook/ld_library_path_lib.sh'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/bin'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib/pkgconfig/dobot_msgs_v3.pc'
+[3.362s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib/python3.10/site-packages'
+[3.362s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/bin'
+[3.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.ps1'
+[3.363s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.dsv'
+[3.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.sh'
+[3.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.bash'
+[3.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/dobot_msgs_v3/package.zsh'
+[3.366s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/share/colcon-core/packages/dobot_msgs_v3)
+[3.366s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3' with build type 'ament_python'
+[3.367s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_bringup_v3', 'ament_prefix_path')
+[3.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/ament_prefix_path.ps1'
+[3.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/ament_prefix_path.dsv'
+[3.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/ament_prefix_path.sh'
+[3.376s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.376s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.817s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3'
+[3.817s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.818s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.351s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3': CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup_v3 build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/install.log --single-version-externally-managed install_data
+[4.726s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3' for CMake module files
+[4.727s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/dobot_bringup_v3' returned '0': CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup_v3 build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dobot_bringup_v3/install.log --single-version-externally-managed install_data
+[4.728s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3' for CMake config files
+[4.730s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib'
+[4.730s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/bin'
+[4.730s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/pkgconfig/dobot_bringup_v3.pc'
+[4.730s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages'
+[4.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_bringup_v3', 'pythonpath')
+[4.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/pythonpath.ps1'
+[4.732s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/pythonpath.dsv'
+[4.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/hook/pythonpath.sh'
+[4.733s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/bin'
+[4.733s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_bringup_v3)
+[4.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.ps1'
+[4.735s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.dsv'
+[4.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.sh'
+[4.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.bash'
+[4.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/dobot_bringup_v3/package.zsh'
+[4.736s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/share/colcon-core/packages/dobot_bringup_v3)
+[4.737s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/cr5_dg4f_cell' with build type 'ament_python'
+[4.737s] Level 1:colcon.colcon_core.shell:create_environment_hook('cr5_dg4f_cell', 'ament_prefix_path')
+[4.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/ament_prefix_path.ps1'
+[4.739s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/ament_prefix_path.dsv'
+[4.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/ament_prefix_path.sh'
+[4.741s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.741s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.626s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/cr5_dg4f_cell'
+[5.627s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.627s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/cr5_dg4f_cell': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description:/opt/ros/humble CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/local/lib/python3.10/dist-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cr5_dg4f_cell build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/install.log --single-version-externally-managed install_data
+[6.887s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell' for CMake module files
+[6.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/src/cr5_dg4f_cell' returned '0': AMENT_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description:/opt/ros/humble CMAKE_PREFIX_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_rviz:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_driver:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/nova2_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr7_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr3_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr16_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr12_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr10_moveit:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_gazebo:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_moveit_config:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_gz LD_LIBRARY_PATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_bringup_v3/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg4f_description/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/servo_action/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_msgs_v3/local/lib/python3.10/dist-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_moveit/lib/python3.10/site-packages:/home/tech_ozeki/dobot_tesollo_ros2_ws/install/dobot_demo/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cr5_dg4f_cell build --build-base /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/build install --record /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cr5_dg4f_cell/install.log --single-version-externally-managed install_data
+[6.889s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell' for CMake config files
+[6.890s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib'
+[6.890s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/bin'
+[6.890s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/pkgconfig/cr5_dg4f_cell.pc'
+[6.890s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/lib/python3.10/site-packages'
+[6.891s] Level 1:colcon.colcon_core.shell:create_environment_hook('cr5_dg4f_cell', 'pythonpath')
+[6.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/pythonpath.ps1'
+[6.891s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/pythonpath.dsv'
+[6.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/hook/pythonpath.sh'
+[6.893s] Level 1:colcon.colcon_core.environment:checking '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/bin'
+[6.893s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cr5_dg4f_cell)
+[6.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/package.ps1'
+[6.894s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/package.dsv'
+[6.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/package.sh'
+[6.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/package.bash'
+[6.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/cr5_dg4f_cell/package.zsh'
+[6.895s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cr5_dg4f_cell/share/colcon-core/packages/cr5_dg4f_cell)
+[6.896s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.897s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.897s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.897s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.949s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[6.949s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.950s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.950s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.950s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[6.950s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.950s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/local_setup.ps1'
+[6.952s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/_local_setup_util_ps1.py'
+[6.954s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/setup.ps1'
+[6.956s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/local_setup.sh'
+[6.957s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/_local_setup_util_sh.py'
+[6.958s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/setup.sh'
+[6.960s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/local_setup.bash'
+[6.961s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/setup.bash'
+[6.962s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/local_setup.zsh'
+[6.963s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tech_ozeki/dobot_tesollo_ros2_ws/install/setup.zsh'

@@ -1,0 +1,113 @@
+[0.447s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/cra_description -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description
+[1.572s] -- The C compiler identification is GNU 11.4.0
+[1.572s] -- The CXX compiler identification is GNU 11.4.0
+[1.769s] -- Detecting C compiler ABI info
+[2.092s] -- Detecting C compiler ABI info - done
+[2.109s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.110s] -- Detecting C compile features
+[2.111s] -- Detecting C compile features - done
+[2.117s] -- Detecting CXX compiler ABI info
+[2.407s] -- Detecting CXX compiler ABI info - done
+[2.423s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.424s] -- Detecting CXX compile features
+[2.425s] -- Detecting CXX compile features - done
+[2.434s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.781s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.152s] -- Configuring done
+[3.171s] -- Generating done
+[3.177s] -- Build files have been written to: /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description
+[3.222s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tech_ozeki/dobot_tesollo_ros2_ws/src/DOBOT_6Axis_ROS2_V3/cra_description -DCMAKE_INSTALL_PREFIX=/home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description
+[3.228s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description -- -j12 -l12
+[3.536s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description -- -j12 -l12
+[3.540s] Invoking command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description
+[3.572s] -- Install configuration: ""
+[3.582s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/ament_index/resource_index/package_run_dependencies/cra_description
+[3.584s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/ament_index/resource_index/parent_prefix_path/cra_description
+[3.587s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/environment/ament_prefix_path.sh
+[3.588s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/environment/ament_prefix_path.dsv
+[3.588s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/environment/path.sh
+[3.589s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/environment/path.dsv
+[3.590s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/local_setup.bash
+[3.590s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/local_setup.sh
+[3.591s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/local_setup.zsh
+[3.592s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/local_setup.dsv
+[3.593s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.dsv
+[3.596s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/ament_index/resource_index/packages/cra_description
+[3.598s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/cmake/cra_descriptionConfig.cmake
+[3.598s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/cmake/cra_descriptionConfig-version.cmake
+[3.599s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/package.xml
+[3.599s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf
+[3.600s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr16_robot.xacro
+[3.601s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr3_robot.xacro
+[3.601s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr12_robot.xacro
+[3.601s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/nova2_robot.xacro
+[3.602s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/nova5_robot.xacro
+[3.602s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr7_robot.xacro
+[3.603s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr5_robot.xacro
+[3.603s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/urdf/cr10_robot.xacro
+[3.604s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes
+[3.605s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16
+[3.607s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/base_link.STL
+[3.616s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link3.STL
+[3.619s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link5.STL
+[3.625s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link6.STL
+[3.625s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link2.STL
+[3.626s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link1.STL
+[3.627s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr16/Link4.STL
+[3.633s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12
+[3.634s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J4.STL
+[3.636s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/base_link0.STL
+[3.643s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J5.STL
+[3.646s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J1.STL
+[3.648s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J6.STL
+[3.652s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J3.STL
+[3.668s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr12/J2.STL
+[3.669s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5
+[3.669s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/base_link.STL
+[3.669s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link3.STL
+[3.669s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link5.STL
+[3.669s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link6.STL
+[3.671s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link2.STL
+[3.673s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link1.STL
+[3.675s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova5/Link4.STL
+[3.682s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10
+[3.682s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/base_link.STL
+[3.689s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link3.STL
+[3.692s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link5.STL
+[3.692s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link6.STL
+[3.693s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link2.STL
+[3.697s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link1.STL
+[3.700s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr10/Link4.STL
+[3.700s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7
+[3.700s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J4.STL
+[3.707s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/base_link0.STL
+[3.707s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J5.STL
+[3.708s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J1.STL
+[3.708s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J6.STL
+[3.709s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J3.STL
+[3.713s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr7/J2.STL
+[3.725s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3
+[3.726s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/base_link.STL
+[3.737s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link3.STL
+[3.741s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link5.STL
+[3.742s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link6.STL
+[3.747s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link2.STL
+[3.763s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link1.STL
+[3.764s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr3/Link4.STL
+[3.764s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2
+[3.764s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/base_link.STL
+[3.764s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link3.STL
+[3.767s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link5.STL
+[3.773s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link6.STL
+[3.776s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link2.STL
+[3.776s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link1.STL
+[3.781s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/nova2/Link4.STL
+[3.785s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5
+[3.787s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link3.dae
+[3.789s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link5.dae
+[3.792s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/base_link.dae
+[3.794s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link6.dae
+[3.798s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link4.dae
+[3.802s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link1.dae
+[3.806s] -- Installing: /home/tech_ozeki/dobot_tesollo_ros2_ws/install/cra_description/share/cra_description/meshes/cr5/Link2.dae
+[3.822s] Invoked command in '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tech_ozeki/dobot_tesollo_ros2_ws/build/cra_description

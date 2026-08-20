@@ -1,0 +1,6 @@
+[console_scripts]
+continuous_cell = cr5_dg4f_cell.continuous_cell:main
+continuous_cell_dg3f_m = cr5_dg4f_cell.continuous_cell_dg3f_m:main
+joint_state_relay = cr5_dg4f_cell.joint_state_relay:main
+robot_description_topic = cr5_dg4f_cell.robot_description_topic:main
+

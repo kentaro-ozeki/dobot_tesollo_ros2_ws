@@ -1,0 +1,6 @@
+source;share/cr5_dg4f_cell/hook/pythonpath.ps1
+source;share/cr5_dg4f_cell/hook/pythonpath.dsv
+source;share/cr5_dg4f_cell/hook/pythonpath.sh
+source;share/cr5_dg4f_cell/hook/ament_prefix_path.ps1
+source;share/cr5_dg4f_cell/hook/ament_prefix_path.dsv
+source;share/cr5_dg4f_cell/hook/ament_prefix_path.sh

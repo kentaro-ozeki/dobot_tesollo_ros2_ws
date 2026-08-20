@@ -1,0 +1,66 @@
+running egg_info
+creating ../../../build/dg3f_m_description/dg3f_m_description.egg-info
+writing ../../../build/dg3f_m_description/dg3f_m_description.egg-info/PKG-INFO
+writing dependency_links to ../../../build/dg3f_m_description/dg3f_m_description.egg-info/dependency_links.txt
+writing entry points to ../../../build/dg3f_m_description/dg3f_m_description.egg-info/entry_points.txt
+writing requirements to ../../../build/dg3f_m_description/dg3f_m_description.egg-info/requires.txt
+writing top-level names to ../../../build/dg3f_m_description/dg3f_m_description.egg-info/top_level.txt
+writing manifest file '../../../build/dg3f_m_description/dg3f_m_description.egg-info/SOURCES.txt'
+reading manifest file '../../../build/dg3f_m_description/dg3f_m_description.egg-info/SOURCES.txt'
+writing manifest file '../../../build/dg3f_m_description/dg3f_m_description.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/build
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/build/lib
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/build/lib/dg3f_m_description
+copying dg3f_m_description/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/build/lib/dg3f_m_description
+running install
+running install_lib
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/lib/python3.10/site-packages/dg3f_m_description
+copying /home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/build/lib/dg3f_m_description/__init__.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/lib/python3.10/site-packages/dg3f_m_description
+byte-compiling /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/lib/python3.10/site-packages/dg3f_m_description/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/ament_index
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/ament_index/resource_index
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/ament_index/resource_index/packages
+copying resource/dg3f_m_description -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/ament_index/resource_index/packages
+copying package.xml -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/launch
+copying launch/dg3f_m_display.launch.py -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/launch
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/urdf
+copying urdf/dg3f_m.urdf -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/urdf
+copying urdf/dg3f_m.xacro -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/urdf
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/config
+copying config/dg3f_m_display.rviz -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/config
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_dg_base_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_23_1_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_1_tip_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_23_tip_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_1_2_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_23_3_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_dg_mount_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_1_4_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_1_1_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_23_2_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_23_4_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+copying meshes/dg3f_m/collision/l_1_3_c.STL -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/collision
+creating /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_23_2.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_1_1.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_1_4.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_dg_base.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_1_tip.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_23_tip.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_1_2.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_dg_mount.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_23_1.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_1_3.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_23_3.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+copying meshes/dg3f_m/visual/l_23_4.dae -> /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/share/dg3f_m_description/meshes/dg3f_m/visual
+running install_egg_info
+Copying ../../../build/dg3f_m_description/dg3f_m_description.egg-info to /home/tech_ozeki/dobot_tesollo_ros2_ws/install/dg3f_m_description/lib/python3.10/site-packages/dg3f_m_description-0.0.1-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/tech_ozeki/dobot_tesollo_ros2_ws/build/dg3f_m_description/install.log'
